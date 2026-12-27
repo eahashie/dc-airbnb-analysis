@@ -1,5 +1,7 @@
 # Where Should an Investor Buy an Airbnb in DC?
 
+📄 **[Read the full case study (PDF)](case_study.pdf)**
+
 An analysis of Washington, DC Airbnb listings to find which neighborhoods bring in the most revenue, not just the highest nightly prices.
 
 ![Revenue by neighborhood](figures/fig1_revenue_by_neighborhood.png)
